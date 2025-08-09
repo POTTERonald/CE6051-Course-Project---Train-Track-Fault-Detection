@@ -1,4 +1,8 @@
 # 🚄 Railway Track Fault Detection using CNN
+<h3 align="center">Project Members</h3>
+<p align="center">
+  Saumy Tiwari &emsp; Prashant Baranwal &emsp; Vikash Singh Tomar &emsp; Shreyas Rao &emsp; Ryan Lobo &emsp; Siddharth Nair
+</p>
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange.svg)](https://www.tensorflow.org/)
