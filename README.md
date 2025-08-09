@@ -67,6 +67,7 @@ The model classifies **224×224 RGB images** into 10 defect categories, includin
 - Dataset: [Google Drive Link](https://drive.google.com/drive/folders/1RET4FEspKf6v8Q6eIfJ2Prs8YkOQdJA3)
 - Model & Code: [Colab Notebook](https://colab.research.google.com/drive/1xz0ijryHnDZoF0HfOvEU-eovaOoYfcS8?usp=sharing)
 - Live Demo: [Web App](https://cheerful-mouse-eagerly.ngrok-free.app/)
+- Project Report: [CE6051 ML in Civil Engineering Group Project](https://drive.google.com/file/d/1DKTFu_nRtc1PxW-Igaseex7-_efM3UBe/view?usp=sharing)
 
 
 
